@@ -1,3 +1,3 @@
 # badges
 Happy to share with you.
-this is my first new badge.
+This is my first new Badges.
